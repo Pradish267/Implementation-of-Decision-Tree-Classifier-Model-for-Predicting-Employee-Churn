@@ -29,8 +29,8 @@ To write a Python program to implement the Decision Tree Classifier model for pr
 # Program to implement the Decision Tree Classifier
 # Model for Predicting Employee Churn.
 #
-# Developed by: CHARUMATHI A
-# RegisterNumber:212224230045
+# Developed by: Pradish Priyan S P
+# RegisterNumber:212225230210
 
 import pandas as pd
 
